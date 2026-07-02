@@ -1,0 +1,20 @@
+{
+  "name": "flood-risk-checker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Flood risk checker web app",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "seed": "node backend/seed.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "mongoose": "^9.7.3"
+  }
+}
